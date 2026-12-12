@@ -14,6 +14,11 @@ Melega Labs builds open, multichain products for trading, token distribution, di
 | **MARCO** | The token and economic layer of the Melega Ecosystem, including MARCO Connect | [marco.melega.ai](https://marco.melega.ai/) |
 | **MARCO Chat** | Private messaging without a phone number | [melega.app](https://melega.app/) |
 | **MAILALO** | Email list cleaning, audience reach and campaigns | [mailalo.com](https://mailalo.com/) |
+| **iDI** | Digital identity intelligence: reads your Digital Profile across social, website, search and reputation, then optimizes and grows it | [idi.social](https://idi.social/) |
+| **MAIORA** | Human Impact marketspace: buy products, book Gigs and propose on opportunities, paying in local currency, Mcredis or both | [maiora.space](https://maiora.space/) |
+| **MMUSD** | Decentralized, overcollateralized stablecoin protocol on BNB Chain (1 MMUSD = 1 USD is a reference target, not a guaranteed peg) | [mmusd.app](https://mmusd.app/) |
+| **Melega Domains** | Search, register and manage domains with transparent registration, renewal and transfer pricing | [melega.domains](https://melega.domains/) |
+| **MELEGA.FUN** | MELEGA ARENA, a browser arcade from Melega Labs: public beta with practice runs and skill-based games | [melega.fun](https://melega.fun/) |
 | **Melega Ecosystem** | Overview of all Melega products and experiments | [melega.ai](https://melega.ai/) |
 
 ## Open source
