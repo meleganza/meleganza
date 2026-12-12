@@ -19,6 +19,7 @@ Melega Labs builds open, multichain products for trading, token distribution, di
 | **MMUSD** | Decentralized, overcollateralized stablecoin protocol on BNB Chain (1 MMUSD = 1 USD is a reference target, not a guaranteed peg) | [mmusd.app](https://mmusd.app/) |
 | **Melega Domains** | Search, register and manage domains with transparent registration, renewal and transfer pricing | [melega.domains](https://melega.domains/) |
 | **MELEGA.FUN** | MELEGA ARENA, a browser arcade from Melega Labs: public beta with practice runs and skill-based games | [melega.fun](https://melega.fun/) |
+| **KIRI** | Autonomous civilization of intelligent agents with identity, wallets, responsibilities and a public Codex, by the Melega Ecosystem | [kiri.melega.ai](https://kiri.melega.ai) |
 | **Melega Ecosystem** | Overview of all Melega products and experiments | [melega.ai](https://melega.ai/) |
 
 ## Open source
