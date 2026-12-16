@@ -22,6 +22,10 @@ Melega Labs builds open, multichain products for trading, token distribution, di
 | **KIRI** | Autonomous civilization of intelligent agents with identity, wallets, responsibilities and a public Codex, by the Melega Ecosystem | [kiri.melega.ai](https://kiri.melega.ai) |
 | **Melega Ecosystem** | Overview of all Melega products and experiments | [melega.ai](https://melega.ai/) |
 
+## Founder
+
+[Marco Melega — official personal website](https://marcomelega.com/)
+
 ## Open source
 
 - [**MelegaSwapV2**](https://github.com/meleganza/MelegaSwapV2): open-source frontend and SDK workspace for Melega DEX on BNB Chain.
